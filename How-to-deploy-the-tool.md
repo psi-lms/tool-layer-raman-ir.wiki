@@ -15,5 +15,6 @@ Pushing to the development server can be done at any time, as it is acceptable t
 1. Merge into master with a pull request
 1. Create a git tag using CalVer, e.g. vYY.MM.N, where YY is the two-digit year, MM is the two-digit month, and N is a sequential number starting from 0 for every release in that month. E.g., for the v20.11.0 release, you can type `git tag v20.11.0` (check the tags first with `git tag -l`)
 1. Push the tag to GitHub with `git push --tags`
+1. Possibly mark it as a new release from the GitHub GUI
 1. (Only the first time) Add a git remote `prod-dokku` to your git repo, pointing to `dokku@materialscloud.io:layer-raman`
 1. Push the tagged commit to `prod-dokku` with `git push prod-dokku`
